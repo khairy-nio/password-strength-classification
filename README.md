@@ -2,6 +2,8 @@
 
 A machine learning project that classifies password strength into three categories (Weak, Medium, Strong) using a Genetic Algorithm (GA)-optimized Support Vector Machine (SVM) model. The project includes a user-friendly Streamlit web application for real-time password strength prediction.
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1zo_-R-CkrnP5uW8ArrjAUJ8DC00JuiXw?usp=sharing)
+
 ## 🎯 Project Overview
 
 This project implements a sophisticated password strength classification system that:
@@ -33,6 +35,14 @@ The Genetic Algorithm selected the following optimal features:
 9. `ascii_sum` - Sum of ASCII values
 10. `reversed_word` - Contains reversed common words
 11. `vowel_ratio` - Ratio of vowels
+
+## 📓 Google Colab Notebook
+
+You can also run this project in Google Colab! Click the badge above or use this link:
+
+🔗 [Open in Google Colab](https://colab.research.google.com/drive/1zo_-R-CkrnP5uW8ArrjAUJ8DC00JuiXw?usp=sharing)
+
+The Colab notebook contains the complete implementation with all cells ready to run.
 
 ## 🚀 Quick Start
 
